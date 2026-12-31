@@ -419,7 +419,7 @@ When using DIGDA-2D in scientific research, please cite the software DOI corresp
 
 ### Associated Manuscript
 
-Kobayashi, H., and Oka, A., *Global simulation of early diagenesis in marine sediments using the Diagenesis and Geochemistry of Deep-sea sediments for climate–carbon cycle assessment (DIGDA) model*. Manuscript in preparation.
+Kobayashi, H., and Oka, A., *DIGDA v1.0.0: development and evaluation of a global sediment diagenesis model for ocean biogeochemical simulations*. Manuscript in preparation.
 
 The manuscript describes the model formulation, numerical configuration, evaluation against observational constraints, and applications to global sediment biogeochemical simulations.
 

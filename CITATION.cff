@@ -25,3 +25,5 @@ keywords:
   - Fortran
   - MPI
   - carbon isotopes
+title: "DIGDA-2D"
+version: "1.0.0"
